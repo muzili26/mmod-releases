@@ -1,0 +1,5 @@
+{
+  "version": "2.00.1",
+  "notes": "首个发布版本：设备连接（经典蓝牙 SPP + BLE 双链路）、表盘与应用安装、后台保活。",
+  "page": "https://github.com/muzili26/mmod-releases/releases/latest"
+}
