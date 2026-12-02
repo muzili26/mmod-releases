@@ -1,5 +1,5 @@
 {
-  "version": "2.00.1",
-  "notes": "首个发布版本：设备连接（经典蓝牙 SPP + BLE 双链路）、表盘与应用安装、后台保活。",
+  "version": "2.00.2",
+  "notes": "设置页图标全部更新；底部工具栏选中项加背景、未选中加深；表盘与应用列表支持搜索；手机端页面左右边距统一；新增通知权限入口；连上后自动同步时间。",
   "page": "https://github.com/muzili26/mmod-releases/releases/latest"
 }
